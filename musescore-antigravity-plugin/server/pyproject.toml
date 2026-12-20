@@ -1,0 +1,14 @@
+[project]
+name = "musescore-antigravity-mcp"
+version = "0.1.0"
+description = "Local MCP server and HTTP polling bridge for controlling MuseScore Studio 4.x from Google Antigravity."
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.2.0,<2.0.0",
+]
+
+[project.scripts]
+musescore-antigravity-mcp = "server:main"
+
+[tool.uv]
+package = false

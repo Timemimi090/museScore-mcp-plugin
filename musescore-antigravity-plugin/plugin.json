@@ -1,0 +1,11 @@
+{
+  "name": "musescore-antigravity-plugin",
+  "displayName": "MuseScore Studio Bridge",
+  "version": "0.1.0",
+  "description": "Real-time MuseScore Studio 4.x integration for Google Antigravity via a local FastMCP server, HTTP polling bridge, and music-arranging skill to read, analyze, and safely edit scores.",
+  "suggestedPrompts": [
+    "ช่วยเช็กการเชื่อมต่อ MuseScore แล้วสรุปข้อมูลสกอร์เพลงที่เปิดอยู่ตอนนี้",
+    "อ่านและวิเคราะห์โน้ตห้องที่ 1 ถึง 8 ของพาร์ตแรก พร้อมแนะนำคอร์ดที่เหมาะสม",
+    "เสนอแผนเปลี่ยนคีย์ห้องที่ 1 ถึง 4 ขึ้น 2 semitones แล้วช่วยแก้ไขใน MuseScore"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "musescore-antigravity": {
+      "command": "<PATH_TO_PLUGIN>/server/.venv/Scripts/python.exe",
+      "args": [
+        "<PATH_TO_PLUGIN>/server/server.py"
+      ],
+      "env": {
+        "MUSESCORE_BRIDGE_HOST": "127.0.0.1",
+        "MUSESCORE_BRIDGE_PORT": "8765"
+      }
+    }
+  }
+}
